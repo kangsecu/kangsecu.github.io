@@ -15,7 +15,6 @@ In addition to security research, I have a strong passion for **hacking** and **
 
 Recent
 =====
-- My paper 'Encrypted Latent KV Caches for FHE-Based LLM Decoding' was accepted to ICLR 2027.
-- I competed in **DEF CON CTF 34, 2026** as a member of Team **Cold Fusion**. We advanced to the finals after ranking 3th in the qualifiers and ultimately finished in 4th place in the final competition.  
-- Graduated **Summa Cum Laude** with a Master's degree from the Graduate School of Information Security at Korea University.
+- **My paper 'Encrypted Latent KV Caches for FHE-Based LLM Decoding' was accepted to ICLR 2027.**
+- I competed in **DEF CON CTF 34, 2026** as a member of Team **Cold Fusion**. We advanced to the finals after ranking 3th in the qualifiers and ultimately finished in **4th place in the final competition**.  
 
